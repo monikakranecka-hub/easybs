@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EasyBS — Symulator nagród</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <div class="logo">EBS</div>
+      <div>
+        <h1>EasyBS — Symulator nagród</h1>
+        <p class="lead">Symulator z animacj¹ i loaderem procentowym.</p>
+      </div>
+    </div>
+    <div class="muted">easybs.con</div>
+  </header>
+
+  <div class="card">
+    <h2>Wpisz nick i wybierz punkty</h2>
+    <div class="form-row">
+      <input id="nick" type="text" placeholder="Wpisz nick">
+      <select id="reward">
+        <option value="30">30 pkt</option>
+        <option value="80">80 pkt</option>
+        <option value="170">170 pkt</option>
+        <option value="360">360 pkt</option>
+      </select>
+      <button class="btn" id="generate">GENERUJ</button>
+    </div>
+    <div id="resultArea" style="display:none">
+      <div class="result-card">
+        <div class="gem-anim" id="gem">??</div>
+        <div class="progress-wrap">
+          <div class="result-text" id="resTitle">Symulacja: przygotowujemy Twój bonus...</div>
+          <div class="muted" id="resSub">Prosimy czekaæ — trwa proces generowania.</div>
+          <div class="progress-bar"><i id="progBar"></i></div>
+          <div class="loader-text" id="loaderText">£adowanie oferty...</div>
+          <div style="margin-top:12px;display:flex;gap:8px;align-items:center;">
+            <button class="btn" id="verifyBtn">WERYFIKUJ I ODBIERZ</button>
+            <div class="muted">(kliknij, aby otworzyæ weryfikacjê)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="muted">© EasyBS — nieoficjalne. Oferty BestLocker.</div>
+  </footer>
+</div>
+
+<div class="locker-modal" id="lockerModal">
+  <div class="locker-inner">
+    <h3>Weryfikacja — wykonaj ofertê</h3>
+    <div id="lockerPlaceholder"></div>
+    <div style="display:flex;justify-content:flex-end;margin-top:12px">
+      <button class="btn" id="closeLocker">Zamknij</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
